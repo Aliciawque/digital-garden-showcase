@@ -33,6 +33,10 @@ On a phone, a smaller circular patch keeps nearby flowers available for a full h
 
 [Read the making-of notes](https://digitalgarden.si/about/?utm_source=github&utm_medium=referral&utm_campaign=showcase#making-of) · [Controls, audio and capture guide](https://digitalgarden.si/guide/?utm_source=github&utm_medium=referral&utm_campaign=showcase)
 
+## Three.js terrain tile LOD · 28 November 2026
+
+[Study summary](notes/houdini-terrain-tile-lod-threejs.md) · [Read the original experiment, method and full tables](https://digitalgarden.si/blog/houdini-terrain-tile-lod-threejs/)
+
 ## Three.js procedural terrain · 25 November 2026
 
 [Study summary](notes/procedural-terrain-in-threejs.md) · [Full desktop experiment and lab](https://digitalgarden.si/blog/procedural-terrain-in-threejs/)

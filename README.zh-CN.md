@@ -24,6 +24,10 @@ Alicia 创作的免费 3D 互动花卉作品。打开浏览器，探索四季与
 
 [阅读双语创作手记](https://digitalgarden.si/zh/about/?utm_source=github&utm_medium=referral&utm_campaign=showcase#making-of) · [手势、声音与拍摄指南](https://digitalgarden.si/zh/guide/?utm_source=github&utm_medium=referral&utm_campaign=showcase)
 
+## Three.js 分块地形 LOD · 2026-11-28
+
+[实测摘要](notes/houdini-terrain-tile-lod-threejs.zh-CN.md) · [查看官网中文实测全文、方法与完整表格](https://digitalgarden.si/zh/blog/houdini-terrain-tile-lod-threejs/)
+
 ## Three.js 程序化地形 · 2026-11-25
 
 [实测摘要](notes/procedural-terrain-in-threejs.md) · [官网中文原文与复现包](https://digitalgarden.si/zh/blog/procedural-terrain-in-threejs/)

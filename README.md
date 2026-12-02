@@ -33,6 +33,13 @@ On a phone, a smaller circular patch keeps nearby flowers available for a full h
 
 [Read the making-of notes](https://digitalgarden.si/about/?utm_source=github&utm_medium=referral&utm_campaign=showcase#making-of) · [Controls, audio and capture guide](https://digitalgarden.si/guide/?utm_source=github&utm_medium=referral&utm_campaign=showcase)
 
+## Four Houdini workbook studies · 2 December 2026
+
+- [Reading two animations from one Houdini data texture](notes/houdini-ad-board-data-texture.md) · [Original study](https://digitalgarden.si/blog/houdini-ad-board-data-texture/)
+- [What changes when a Houdini dust flipbook gets twice as wide?](notes/houdini-pyro-dust-flipbook-threejs.md) · [Original study](https://digitalgarden.si/blog/houdini-pyro-dust-flipbook-threejs/)
+- [How a cable crosses a step with every vertex above the surface](notes/houdini-cable-hda-anchors-collision.md) · [Original study](https://digitalgarden.si/blog/houdini-cable-hda-anchors-collision/)
+- [Point Deform can move a Gaussian splat without turning it](notes/houdini-animated-gaussian-splats-point-deform.md) · [Original study](https://digitalgarden.si/blog/houdini-animated-gaussian-splats-point-deform/)
+
 ## Three.js terrain tile LOD · 28 November 2026
 
 [Study summary](notes/houdini-terrain-tile-lod-threejs.md) · [Read the original experiment, method and full tables](https://digitalgarden.si/blog/houdini-terrain-tile-lod-threejs/)

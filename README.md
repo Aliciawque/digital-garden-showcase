@@ -33,6 +33,10 @@ On a phone, a smaller circular patch keeps nearby flowers available for a full h
 
 [Read the making-of notes](https://digitalgarden.si/about/?utm_source=github&utm_medium=referral&utm_campaign=showcase#making-of) · [Controls, audio and capture guide](https://digitalgarden.si/guide/?utm_source=github&utm_medium=referral&utm_campaign=showcase)
 
+## Three.js procedural tree and forest LOD · 2 December 2026
+
+[Desktop field note](notes/threejs-procedural-tree.md) · [Original study](https://digitalgarden.si/blog/threejs-procedural-tree/)
+
 ## Four Houdini workbook studies · 2 December 2026
 
 - [Reading two animations from one Houdini data texture](notes/houdini-ad-board-data-texture.md) · [Original study](https://digitalgarden.si/blog/houdini-ad-board-data-texture/)

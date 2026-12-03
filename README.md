@@ -33,6 +33,10 @@ On a phone, a smaller circular patch keeps nearby flowers available for a full h
 
 [Read the making-of notes](https://digitalgarden.si/about/?utm_source=github&utm_medium=referral&utm_campaign=showcase#making-of) · [Controls, audio and capture guide](https://digitalgarden.si/guide/?utm_source=github&utm_medium=referral&utm_campaign=showcase)
 
+## Houdini Copernicus NCA bark study
+
+[English summary](notes/houdini-copernicus-nca-bark.md) · [中文摘要](notes/houdini-copernicus-nca-bark.zh-CN.md) · [Original](https://digitalgarden.si/blog/houdini-copernicus-nca-bark/)
+
 ## Three.js procedural tree and forest LOD · 2 December 2026
 
 [Desktop field note](notes/threejs-procedural-tree.md) · [Original study](https://digitalgarden.si/blog/threejs-procedural-tree/)

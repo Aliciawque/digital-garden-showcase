@@ -33,6 +33,10 @@ On a phone, a smaller circular patch keeps nearby flowers available for a full h
 
 [Read the making-of notes](https://digitalgarden.si/about/?utm_source=github&utm_medium=referral&utm_campaign=showcase#making-of) · [Controls, audio and capture guide](https://digitalgarden.si/guide/?utm_source=github&utm_medium=referral&utm_campaign=showcase)
 
+## Houdini COPs Paint 3D
+
+[English summary](notes/houdini-copernicus-paint-3d.md) · [Original and reproduction files](https://digitalgarden.si/blog/houdini-copernicus-paint-3d/)
+
 ## Houdini Copernicus NCA bark study
 
 [English summary](notes/houdini-copernicus-nca-bark.md) · [中文摘要](notes/houdini-copernicus-nca-bark.zh-CN.md) · [Original](https://digitalgarden.si/blog/houdini-copernicus-nca-bark/)

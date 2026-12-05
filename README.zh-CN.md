@@ -24,6 +24,10 @@ Alicia 创作的免费 3D 互动花卉作品。打开浏览器，探索四季与
 
 [阅读双语创作手记](https://digitalgarden.si/zh/about/?utm_source=github&utm_medium=referral&utm_campaign=showcase#making-of) · [手势、声音与拍摄指南](https://digitalgarden.si/zh/guide/?utm_source=github&utm_medium=referral&utm_campaign=showcase)
 
+## Houdini COPs Paint 3D 实测
+
+[英文摘要](notes/houdini-copernicus-paint-3d.md) · [中文原文与复现包](https://digitalgarden.si/zh/blog/houdini-copernicus-paint-3d/)
+
 ## Houdini COPs 树皮纹理实测
 
 [中文摘要](notes/houdini-copernicus-nca-bark.zh-CN.md) · [English summary](notes/houdini-copernicus-nca-bark.md) · [官网中文原文](https://digitalgarden.si/zh/blog/houdini-copernicus-nca-bark/)

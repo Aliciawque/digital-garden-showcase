@@ -24,6 +24,12 @@ Alicia 创作的免费 3D 互动花卉作品。打开浏览器，探索四季与
 
 [阅读双语创作手记](https://digitalgarden.si/zh/about/?utm_source=github&utm_medium=referral&utm_campaign=showcase#making-of) · [手势、声音与拍摄指南](https://digitalgarden.si/zh/guide/?utm_source=github&utm_medium=referral&utm_campaign=showcase)
 
+## 三篇桌面实测 · 2026-12-07
+
+- [Blender 5.3 SkySplat 视频训练](notes/blender-skysplat-video-training.md) · [中文原文](https://digitalgarden.si/zh/blog/blender-skysplat-video-training/)
+- [Remotion 高斯泼溅花园走查](notes/splat-walkthrough-remotion-garden.md) · [中文原文](https://digitalgarden.si/zh/blog/splat-walkthrough-remotion-garden/)
+- [Houdini 22 Kimodo 文本生成动作](notes/text-to-motion-houdini.md) · [中文原文](https://digitalgarden.si/zh/blog/text-to-motion-houdini/)
+
 ## Houdini COPs Paint 3D 实测
 
 [英文摘要](notes/houdini-copernicus-paint-3d.md) · [中文原文与复现包](https://digitalgarden.si/zh/blog/houdini-copernicus-paint-3d/)

@@ -33,6 +33,12 @@ On a phone, a smaller circular patch keeps nearby flowers available for a full h
 
 [Read the making-of notes](https://digitalgarden.si/about/?utm_source=github&utm_medium=referral&utm_campaign=showcase#making-of) · [Controls, audio and capture guide](https://digitalgarden.si/guide/?utm_source=github&utm_medium=referral&utm_campaign=showcase)
 
+## Three desktop field tests · 7 December 2026
+
+- [Blender 5.3 SkySplat video training](notes/blender-skysplat-video-training.md) · [English original](https://digitalgarden.si/blog/blender-skysplat-video-training/)
+- [Remotion Gaussian-splat garden walkthrough](notes/splat-walkthrough-remotion-garden.md) · [English original](https://digitalgarden.si/blog/splat-walkthrough-remotion-garden/)
+- [Kimodo text to motion in Houdini 22](notes/text-to-motion-houdini.md) · [English original](https://digitalgarden.si/blog/text-to-motion-houdini/)
+
 ## Houdini COPs Paint 3D
 
 [English summary](notes/houdini-copernicus-paint-3d.md) · [Original and reproduction files](https://digitalgarden.si/blog/houdini-copernicus-paint-3d/)

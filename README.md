@@ -33,6 +33,10 @@ On a phone, a smaller circular patch keeps nearby flowers available for a full h
 
 [Read the making-of notes](https://digitalgarden.si/about/?utm_source=github&utm_medium=referral&utm_campaign=showcase#making-of) · [Controls, audio and capture guide](https://digitalgarden.si/guide/?utm_source=github&utm_medium=referral&utm_campaign=showcase)
 
+## Nano Banana 3 depth maps and MoGe-2
+
+- [Nano Banana 3 depth maps and MoGe-2](notes/nano-banana-3-depth-normal-maps.md) · [Digital Garden](https://digitalgarden.si/blog/nano-banana-3-depth-normal-maps/)
+
 ## Three desktop field tests · 7 December 2026
 
 - [Blender 5.3 SkySplat video training](notes/blender-skysplat-video-training.md) · [English original](https://digitalgarden.si/blog/blender-skysplat-video-training/)

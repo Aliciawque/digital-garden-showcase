@@ -24,6 +24,10 @@ Alicia 创作的免费 3D 互动花卉作品。打开浏览器，探索四季与
 
 [阅读双语创作手记](https://digitalgarden.si/zh/about/?utm_source=github&utm_medium=referral&utm_campaign=showcase#making-of) · [手势、声音与拍摄指南](https://digitalgarden.si/zh/guide/?utm_source=github&utm_medium=referral&utm_campaign=showcase)
 
+## Nano Banana 3 深度与法线同图实测
+
+- [Nano Banana 3 深度与法线同图实测](notes/nano-banana-3-depth-normal-maps.md) · [Digital Garden](https://digitalgarden.si/zh/blog/nano-banana-3-depth-normal-maps/)
+
 ## 三篇桌面实测 · 2026-12-07
 
 - [Blender 5.3 SkySplat 视频训练](notes/blender-skysplat-video-training.md) · [中文原文](https://digitalgarden.si/zh/blog/blender-skysplat-video-training/)

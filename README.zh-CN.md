@@ -26,6 +26,8 @@ Alicia 创作的免费 3D 互动花卉作品。打开浏览器，探索四季与
 
 ## 机械花苞动画
 
+- [Blender SOG 裁剪对照（英文）](notes/blender-sog-crop.md) · [官网英文原文](https://digitalgarden.si/blog/blender-sog-crop/)
+
 - [消失的花瓣](notes/procedural-flower-petal-projection.md) · [数字花园](https://digitalgarden.si/zh/blog/procedural-flower-petal-projection/)
 
 ## Nano Banana 3 深度与法线同图实测

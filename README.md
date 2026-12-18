@@ -35,6 +35,8 @@ On a phone, a smaller circular patch keeps nearby flowers available for a full h
 
 ## Mechanical flower animation
 
+- [SkySplat memory after growth stops](notes/blender-skysplat-memory.md) · [Digital Garden](https://digitalgarden.si/blog/blender-skysplat-memory/)
+
 - [Blender SOG crop](notes/blender-sog-crop.md) · [Digital Garden](https://digitalgarden.si/blog/blender-sog-crop/)
 
 - [The missing petal](notes/procedural-flower-petal-projection.md) · [Digital Garden](https://digitalgarden.si/blog/procedural-flower-petal-projection/)

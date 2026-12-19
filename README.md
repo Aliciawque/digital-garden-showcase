@@ -35,6 +35,8 @@ On a phone, a smaller circular patch keeps nearby flowers available for a full h
 
 ## Mechanical flower animation
 
+- [SOG palettes under 8 MB and 8 MiB](notes/blender-sog-palette.md) · [Digital Garden](https://digitalgarden.si/blog/blender-sog-palette/)
+
 - [SkySplat memory after growth stops](notes/blender-skysplat-memory.md) · [Digital Garden](https://digitalgarden.si/blog/blender-skysplat-memory/)
 
 - [Blender SOG crop](notes/blender-sog-crop.md) · [Digital Garden](https://digitalgarden.si/blog/blender-sog-crop/)

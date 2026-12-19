@@ -26,6 +26,8 @@ Alicia 创作的免费 3D 互动花卉作品。打开浏览器，探索四季与
 
 ## 机械花苞动画
 
+- [SOG 调色板的两种文件预算](notes/blender-sog-palette.md) · [官网中文原文](https://digitalgarden.si/zh/blog/blender-sog-palette/)
+
 - [SkySplat 三万步显存实测（英文）](notes/blender-skysplat-memory.md) · [官网英文原文](https://digitalgarden.si/blog/blender-skysplat-memory/)
 
 - [Blender SOG 裁剪对照（英文）](notes/blender-sog-crop.md) · [官网英文原文](https://digitalgarden.si/blog/blender-sog-crop/)

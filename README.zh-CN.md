@@ -26,6 +26,7 @@ Alicia 创作的免费 3D 互动花卉作品。打开浏览器，探索四季与
 
 ## 机械花苞动画
 
+- [叶尖在关键帧之间短了 17 像素](notes/blender-skinned-vs-morph-glb.md) · [官网中文原文](https://digitalgarden.si/zh/blog/blender-skinned-vs-morph-glb/)
 - [T-Rex 摆尾与投影](notes/houdini-trex-tail-shadow.md) · [官网中文原文](https://digitalgarden.si/zh/blog/houdini-trex-tail-shadow/)
 
 - [SOG 调色板的两种文件预算](notes/blender-sog-palette.md) · [官网中文原文](https://digitalgarden.si/zh/blog/blender-sog-palette/)

@@ -26,6 +26,7 @@ Alicia 创作的免费 3D 互动花卉作品。打开浏览器，探索四季与
 
 ## 机械花苞动画
 
+- [闭合圆环里藏着 904 个 UV 反向三角形](notes/procedural-ring-houdini-retopology-uv.md) · [官网中文原文](https://digitalgarden.si/zh/blog/procedural-ring-houdini-retopology-uv/)
 - [叶尖在关键帧之间短了 17 像素](notes/blender-skinned-vs-morph-glb.md) · [官网中文原文](https://digitalgarden.si/zh/blog/blender-skinned-vs-morph-glb/)
 - [T-Rex 摆尾与投影](notes/houdini-trex-tail-shadow.md) · [官网中文原文](https://digitalgarden.si/zh/blog/houdini-trex-tail-shadow/)
 

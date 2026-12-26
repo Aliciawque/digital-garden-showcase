@@ -35,6 +35,7 @@ On a phone, a smaller circular patch keeps nearby flowers available for a full h
 
 ## Mechanical flower animation
 
+- [One pixel of motion on a 1.59M-splat T-Rex](notes/splat-threejs-r188-antialiasing.md) · [Digital Garden](https://digitalgarden.si/blog/splat-threejs-r188-antialiasing/)
 - [A closed ring can hide 904 reversed UV triangles](notes/procedural-ring-houdini-retopology-uv.md) · [Digital Garden](https://digitalgarden.si/blog/procedural-ring-houdini-retopology-uv/)
 - [The missing 17 pixels between two GLB keys](notes/blender-skinned-vs-morph-glb.md) · [Digital Garden](https://digitalgarden.si/blog/blender-skinned-vs-morph-glb/)
 - [A moving T-Rex with a frozen shadow](notes/houdini-trex-tail-shadow.md) · [Digital Garden](https://digitalgarden.si/blog/houdini-trex-tail-shadow/)

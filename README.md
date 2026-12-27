@@ -36,6 +36,7 @@ On a phone, a smaller circular patch keeps nearby flowers available for a full h
 ## Mechanical flower animation
 
 - [Why a zero splat budget still drew a church](notes/splat-lcc2-threejs-maxpoints.md) · [Digital Garden](https://digitalgarden.si/blog/splat-lcc2-threejs-maxpoints/)
+- [How a comet lost its tail in a 132-byte GLB](notes/blender-smear-lab-threejs-glb.md) · [Digital Garden](https://digitalgarden.si/blog/blender-smear-lab-threejs-glb/)
 - [A shadow under a T-Rex left one question open](notes/splat-typegpu-kit-shadows.md) · [Digital Garden](https://digitalgarden.si/blog/splat-typegpu-kit-shadows/)
 - [One pixel of motion on a 1.59M-splat T-Rex](notes/splat-threejs-r188-antialiasing.md) · [Digital Garden](https://digitalgarden.si/blog/splat-threejs-r188-antialiasing/)
 - [A closed ring can hide 904 reversed UV triangles](notes/procedural-ring-houdini-retopology-uv.md) · [Digital Garden](https://digitalgarden.si/blog/procedural-ring-houdini-retopology-uv/)

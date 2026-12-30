@@ -29,6 +29,7 @@ Alicia 创作的免费 3D 互动花卉作品。打开浏览器，探索四季与
 - [点数预算设为零，山坡上怎么还有座教堂？](notes/splat-lcc2-threejs-maxpoints.md) · [官网中文原文](https://digitalgarden.si/zh/blog/splat-lcc2-threejs-maxpoints/)
 - [霸王龙多了 42,580 个高斯点，外缘只少了一个像素](notes/splat-texmesh2gs-trex-spark.md) · [官网中文原文](https://digitalgarden.si/zh/blog/splat-texmesh2gs-trex-spark/)
 - [同样 50 万个高斯点，为什么两个 PLY 相差 42 MB？](notes/splat-colmapview-webgpu-brush.md) · [官网中文原文](https://digitalgarden.si/zh/blog/splat-colmapview-webgpu-brush/)
+- [点数一个没少，霸王龙背上为什么多了一圈毛？](notes/splat-spark-25-sog-v3.md) · [官网中文原文](https://digitalgarden.si/zh/blog/splat-spark-25-sog-v3/)
 - [小彗星的尾巴，为什么导出 GLB 后就消失了？](notes/blender-smear-lab-threejs-glb.md) · [官网中文原文](https://digitalgarden.si/zh/blog/blender-smear-lab-threejs-glb/)
 - [有影子就说明遮挡正确吗？我给霸王龙加了一块挡板](notes/splat-typegpu-kit-shadows.md) · [官网中文原文](https://digitalgarden.si/zh/blog/splat-typegpu-kit-shadows/)
 - [横移一个像素，看清霸王龙远景的变化](notes/splat-threejs-r188-antialiasing.md) · [官网中文原文](https://digitalgarden.si/zh/blog/splat-threejs-r188-antialiasing/)

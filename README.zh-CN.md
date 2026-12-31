@@ -29,6 +29,8 @@ Alicia 创作的免费 3D 互动花卉作品。打开浏览器，探索四季与
 - [点数预算设为零，山坡上怎么还有座教堂？](notes/splat-lcc2-threejs-maxpoints.md) · [官网中文原文](https://digitalgarden.si/zh/blog/splat-lcc2-threejs-maxpoints/)
 - [霸王龙多了 42,580 个高斯点，外缘只少了一个像素](notes/splat-texmesh2gs-trex-spark.md) · [官网中文原文](https://digitalgarden.si/zh/blog/splat-texmesh2gs-trex-spark/)
 - [同样 50 万个高斯点，为什么两个 PLY 相差 42 MB？](notes/splat-colmapview-webgpu-brush.md) · [官网中文原文](https://digitalgarden.si/zh/blog/splat-colmapview-webgpu-brush/)
+- [加载 SPZ，秒表晚按了一步就选错了方案](notes/splat-spz-url-filebytes.md) · [官网中文原文](https://digitalgarden.si/zh/blog/splat-spz-url-filebytes/)
+- [霸王龙移走了，缓冲区为什么还占着？](notes/splat-spark-trim-accumulators.md) · [官网中文原文](https://digitalgarden.si/zh/blog/splat-spark-trim-accumulators/)
 - [点数一个没少，霸王龙背上为什么多了一圈毛？](notes/splat-spark-25-sog-v3.md) · [官网中文原文](https://digitalgarden.si/zh/blog/splat-spark-25-sog-v3/)
 - [小彗星的尾巴，为什么导出 GLB 后就消失了？](notes/blender-smear-lab-threejs-glb.md) · [官网中文原文](https://digitalgarden.si/zh/blog/blender-smear-lab-threejs-glb/)
 - [有影子就说明遮挡正确吗？我给霸王龙加了一块挡板](notes/splat-typegpu-kit-shadows.md) · [官网中文原文](https://digitalgarden.si/zh/blog/splat-typegpu-kit-shadows/)

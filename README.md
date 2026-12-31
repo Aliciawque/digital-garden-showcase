@@ -38,6 +38,8 @@ On a phone, a smaller circular patch keeps nearby flowers available for a full h
 - [Why a zero splat budget still drew a church](notes/splat-lcc2-threejs-maxpoints.md) · [Digital Garden](https://digitalgarden.si/blog/splat-lcc2-threejs-maxpoints/)
 - [42,580 more splats filled gaps but barely changed the outer edge](notes/splat-texmesh2gs-trex-spark.md) · [Digital Garden](https://digitalgarden.si/blog/splat-texmesh2gs-trex-spark/)
 - [Why two 500,000-splat files differed by 42 MB](notes/splat-colmapview-webgpu-brush.md) · [Digital Garden](https://digitalgarden.si/blog/splat-colmapview-webgpu-brush/)
+- [The stopwatch that made fileBytes look faster](notes/splat-spz-url-filebytes.md) · [Digital Garden](https://digitalgarden.si/blog/splat-spz-url-filebytes/)
+- [The second T-Rex left. Why were the buffers still full?](notes/splat-spark-trim-accumulators.md) · [Digital Garden](https://digitalgarden.si/blog/splat-spark-trim-accumulators/)
 - [A correct splat count hid 22,483 pixel errors](notes/splat-spark-25-sog-v3.md) · [Digital Garden](https://digitalgarden.si/blog/splat-spark-25-sog-v3/)
 - [How a comet lost its tail in a 132-byte GLB](notes/blender-smear-lab-threejs-glb.md) · [Digital Garden](https://digitalgarden.si/blog/blender-smear-lab-threejs-glb/)
 - [A shadow under a T-Rex left one question open](notes/splat-typegpu-kit-shadows.md) · [Digital Garden](https://digitalgarden.si/blog/splat-typegpu-kit-shadows/)

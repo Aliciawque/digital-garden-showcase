@@ -38,6 +38,8 @@ On a phone, a smaller circular patch keeps nearby flowers available for a full h
 - [Why a zero splat budget still drew a church](notes/splat-lcc2-threejs-maxpoints.md) · [Digital Garden](https://digitalgarden.si/blog/splat-lcc2-threejs-maxpoints/)
 - [42,580 more splats filled gaps but barely changed the outer edge](notes/splat-texmesh2gs-trex-spark.md) · [Digital Garden](https://digitalgarden.si/blog/splat-texmesh2gs-trex-spark/)
 - [Why two 500,000-splat files differed by 42 MB](notes/splat-colmapview-webgpu-brush.md) · [Digital Garden](https://digitalgarden.si/blog/splat-colmapview-webgpu-brush/)
+- [What a still frame hides on a splatted T-Rex](notes/splat-r188-480p-filter.md) · [Digital Garden](https://digitalgarden.si/blog/splat-r188-480p-filter/)
+- [When two point budgets load the same mountain in Three.js](notes/splat-lcc2-budget-thresholds.md) · [Digital Garden](https://digitalgarden.si/blog/splat-lcc2-budget-thresholds/)
 - [The fingerprints that didn't make it into my GLB](notes/procedural-clay-garden-threejs.md) · [Digital Garden](https://digitalgarden.si/blog/procedural-clay-garden-threejs/)
 - [To check a stop-motion export, look between the keys](notes/blender-glb-step-animation.md) · [Digital Garden](https://digitalgarden.si/blog/blender-glb-step-animation/)
 - [The stopwatch that made fileBytes look faster](notes/splat-spz-url-filebytes.md) · [Digital Garden](https://digitalgarden.si/blog/splat-spz-url-filebytes/)
